@@ -26,4 +26,5 @@ There are the `header.R` and `footer.R` files inside the `rperform` directory wh
 
 ### Results
 Below is an example of the auto comment that is generated when the workflow is triggered by a PR.
-![image](https://raw.githubusercontent.com/EngineerDanny/Rperform/master/images/Rperform_comment.png)
+
+<img width="824" alt="Screenshot 2022-08-12 at 11 55 57 AM" src="https://user-images.githubusercontent.com/47421661/184349192-2231a797-2de9-4de5-bf34-07ce49ac90db.png">
