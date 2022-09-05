@@ -28,3 +28,41 @@ There are the `header.R` and `footer.R` files inside the `rperform` directory wh
 Below is an example of the auto comment that is generated when the workflow is triggered by a PR.
 
 <img width="824" alt="Screenshot 2022-08-12 at 11 55 57 AM" src="https://user-images.githubusercontent.com/47421661/184349192-2231a797-2de9-4de5-bf34-07ce49ac90db.png">
+
+### Testing Rperform on Popular R packages
+
+**Rperform Test 1**
+- Test on the [styler](https://github.com/r-lib/styler) package, main repository [here](https://github.com/EngineerDanny/styler).
+
+- Inside the `script.R` file, the following changes were made. Basically, the tests paths were updated to run the time_metrics functions. Below is the image of the updated script.R file.
+
+```R
+## TEST 1
+Rperform::plot_metrics(
+  test_path = "tests/testthat/test-rmd.R",
+  metric = "time", num_commits = 140,
+  save_data = TRUE,
+  save_plots = TRUE,
+  total_width_in = 20
+)
+
+## TEST 2
+Rperform::plot_metrics(
+  test_path = "tests/testthat/test-escaping.R",
+  metric = "time", num_commits = 140,
+  save_data = TRUE,
+  save_plots = TRUE,
+  total_width_in = 20
+)
+```
+
+- Sample comment created by running the tests. 
+https://github.com/EngineerDanny/styler/pull/1#issuecomment-1229242369
+
+<img width="684" alt="Screenshot 2022-09-04 at 4 46 58 PM" src="https://user-images.githubusercontent.com/47421661/188338179-cc4f8371-29ff-4745-91e4-0a6282806b75.png">
+
+**Rperform Test 2**
+- Test on the [devtools](https://github.com/r-lib/devtools) package.
+- Sample comment created by running the tests. 
+https://github.com/EngineerDanny/devtools/pull/1#issuecomment-1229734119
+
