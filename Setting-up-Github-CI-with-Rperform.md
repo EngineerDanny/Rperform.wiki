@@ -56,9 +56,7 @@ Rperform::plot_metrics(
 )
 ```
 
-- Sample comment created by running the tests. 
-https://github.com/EngineerDanny/styler/pull/1#issuecomment-1229242369
-
+- Sample [comment](https://github.com/EngineerDanny/styler/pull/1#issuecomment-1229242369) created by running the tests.
 <img width="684" alt="Screenshot 2022-09-04 at 4 46 58 PM" src="https://user-images.githubusercontent.com/47421661/188338179-cc4f8371-29ff-4745-91e4-0a6282806b75.png">
 
 **Rperform Test 2**
@@ -85,8 +83,8 @@ Rperform::plot_metrics(
     total_width_in = 30
 )
 ```
-- Sample comment created by running the tests. 
-https://github.com/EngineerDanny/devtools/pull/1#issuecomment-1229734119
+
+- Sample [comment](https://github.com/EngineerDanny/devtools/pull/1#issuecomment-1229734119) created by running the tests. 
 
 <img width="914" alt="Screenshot 2022-09-04 at 7 23 14 PM" src="https://user-images.githubusercontent.com/47421661/188348860-1a94a080-eaf0-455d-a6d1-299617269df2.png">
 
